@@ -1,0 +1,2 @@
+# Novadream
+Mining nft 
