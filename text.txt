@@ -1,0 +1,11 @@
+Novadream/
+├── api/
+│   ├── package.json
+│   └── server.js
+├── web/
+│   ├── package.json
+│   ├── index.html
+│   ├── src.jsx
+│   └── style.css
+├── README.md
+└── Nova dream.zip
